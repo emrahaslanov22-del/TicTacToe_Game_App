@@ -1,0 +1,14 @@
+C:\Users\ThinkPad\Desktop\Network Programming\TicTacToe_Game_App\TicTacToe_Game_App\bin\Debug\net8.0\TicTacToe_Game_App.exe
+C:\Users\ThinkPad\Desktop\Network Programming\TicTacToe_Game_App\TicTacToe_Game_App\bin\Debug\net8.0\TicTacToe_Game_App.deps.json
+C:\Users\ThinkPad\Desktop\Network Programming\TicTacToe_Game_App\TicTacToe_Game_App\bin\Debug\net8.0\TicTacToe_Game_App.runtimeconfig.json
+C:\Users\ThinkPad\Desktop\Network Programming\TicTacToe_Game_App\TicTacToe_Game_App\bin\Debug\net8.0\TicTacToe_Game_App.dll
+C:\Users\ThinkPad\Desktop\Network Programming\TicTacToe_Game_App\TicTacToe_Game_App\bin\Debug\net8.0\TicTacToe_Game_App.pdb
+C:\Users\ThinkPad\Desktop\Network Programming\TicTacToe_Game_App\TicTacToe_Game_App\obj\Debug\net8.0\TicTacToe_Game_App.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ThinkPad\Desktop\Network Programming\TicTacToe_Game_App\TicTacToe_Game_App\obj\Debug\net8.0\TicTacToe_Game_App.AssemblyInfoInputs.cache
+C:\Users\ThinkPad\Desktop\Network Programming\TicTacToe_Game_App\TicTacToe_Game_App\obj\Debug\net8.0\TicTacToe_Game_App.AssemblyInfo.cs
+C:\Users\ThinkPad\Desktop\Network Programming\TicTacToe_Game_App\TicTacToe_Game_App\obj\Debug\net8.0\TicTacToe_Game_App.csproj.CoreCompileInputs.cache
+C:\Users\ThinkPad\Desktop\Network Programming\TicTacToe_Game_App\TicTacToe_Game_App\obj\Debug\net8.0\TicTacToe_Game_App.dll
+C:\Users\ThinkPad\Desktop\Network Programming\TicTacToe_Game_App\TicTacToe_Game_App\obj\Debug\net8.0\refint\TicTacToe_Game_App.dll
+C:\Users\ThinkPad\Desktop\Network Programming\TicTacToe_Game_App\TicTacToe_Game_App\obj\Debug\net8.0\TicTacToe_Game_App.pdb
+C:\Users\ThinkPad\Desktop\Network Programming\TicTacToe_Game_App\TicTacToe_Game_App\obj\Debug\net8.0\TicTacToe_Game_App.genruntimeconfig.cache
+C:\Users\ThinkPad\Desktop\Network Programming\TicTacToe_Game_App\TicTacToe_Game_App\obj\Debug\net8.0\ref\TicTacToe_Game_App.dll

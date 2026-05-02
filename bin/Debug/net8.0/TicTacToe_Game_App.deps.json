@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "TicTacToe_Game_App/1.0.0": {
+        "runtime": {
+          "TicTacToe_Game_App.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "TicTacToe_Game_App/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
